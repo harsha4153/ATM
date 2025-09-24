@@ -1,0 +1,36 @@
+#include <stdio.h>
+int main()
+{
+  int amount=5000;
+    printf("ENTER 1:Acouunt balance\nEnter 2:withdrawn\nEnter 3:case deposit\n");
+    while(1){
+      printf("Enter your choice(1to3):");
+      int ch,rs;
+      scanf("%d",&ch);
+      if(ch==1)
+      {
+        printf("Account Balance:%d\n",amount);
+      }
+  else if(ch==2)
+  {
+        printf("enter the amount to withdraw\n:");
+        scanf("%d",&rs);
+        if(rs>amount)
+        {
+       printf("insufficient balance\n");
+        }
+        else if(ch==3)
+        {
+          printf("enter the amount to deposit\n");
+          scanf("%d",&rs);
+          amount=amount+rs;
+          printf("balance amount\n");
+        }
+      else{
+        printf("invalid choice\n");
+      }
+    printf("Do you want to continue(Type Y for continue):");
+    char d;
+    scanf(" %c",&d);
+    if(d!='Y')
+    {
